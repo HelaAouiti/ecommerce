@@ -29,7 +29,7 @@ jobs:
       SPRING_JPA_HIBERNATE_DDL_AUTO: update
     defaults:
       run:
-        working-directory: backend
+        working-directory: backend/ecommerce-api
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
