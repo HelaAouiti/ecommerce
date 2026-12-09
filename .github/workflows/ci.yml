@@ -79,7 +79,7 @@ jobs:
 
       - uses: docker/build-push-action@v6
         with:
-          context: ./backend
+          context: ./backend/ecommerce-api
           push: true
           tags: ${{ steps.meta-backend.outputs.tags }}
 
